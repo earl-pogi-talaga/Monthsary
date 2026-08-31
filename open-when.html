@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Open When... 💌</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="open-when.css">
+</head>
+
+<body>
+
+    <div class="floating-hearts"></div>
+
+    <main class="container">
+
+        <h1>💌 Open When... 💜</h1>
+
+        <p class="intro">
+            For the moments when you need me,
+            even when I'm not there beside you.
+        </p>
+
+        <div class="envelope-container">
+
+            <div class="envelope" data-message="sad">
+
+                <img src="pic 1.jpg" alt="A picture of me">
+
+                <div class="envelope-title">
+                    💜 Open When You're Sad
+                </div>
+
+            </div>
+
+
+            <div class="envelope" data-message="miss">
+
+                <img src="pic 6.jpg" alt="A picture of me">
+
+                <div class="envelope-title">
+                    😘 Open When You Miss Me
+                </div>
+
+            </div>
+
+
+            <div class="envelope" data-message="stressed">
+
+                <img src="pic 3.jpg" alt="A picture of me">
+
+                <div class="envelope-title">
+                    🤗 Open When You're Stressed
+                </div>
+
+            </div>
+
+
+            <div class="envelope" data-message="hug">
+
+                <img src="pic 4.jpg" alt="A picture of me">
+
+                <div class="envelope-title">
+                    🫂 Open When You Need a Hug
+                </div>
+
+            </div>
+
+
+            <div class="envelope" data-message="sleep">
+
+                <img src="pic 5.jpg" alt="A picture of me">
+
+                <div class="envelope-title">
+                    🤍 Open When You Can't Sleep
+                </div>
+
+            </div>
+
+
+            <div class="envelope" data-message="love">
+
+                <img src="pic 2.jpg" alt="A picture of me">
+
+                <div class="envelope-title">
+                    💚 Open When You Need To Know How Much I Love You
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <button class="back-button" onclick="window.location.href='index.html'">
+            ← Back Home
+        </button>
+
+    </main>
+
+
+    <div class="message-overlay" id="messageOverlay">
+
+        <div class="message-box">
+
+            <button class="close-button" id="closeButton">
+                ×
+            </button>
+
+            <div id="messageContent"></div>
+
+        </div>
+
+    </div>
+
+
+    <audio
+        id="audioPlayer"
+        src="3rd song.mp3"
+        loop
+    ></audio>
+
+
+    <button
+        class="music-control-btn"
+        id="musicBtn"
+        title="Mute / Unmute"
+        aria-label="Mute or unmute music"
+    >
+        🔊
+    </button>
+
+
+    <script src="open-when.js"></script>
+
+</body>
+</html>
